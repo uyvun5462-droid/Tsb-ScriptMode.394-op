@@ -1,6 +1,6 @@
 -- Chạy script thứ 1 ở một luồng độc lập
 task.spawn(function()
-    loadstring(game:HttpGet("loadstring(game:HttpGet("https://pastefy.app/WevEfIxC/raw"))()"))()
+    loadstring(game:HttpGet("loadstring(game:HttpGet("https://pastefy.app/WevEfIxC/raw"))()
 end)
 
 -- Chạy script thứ 2 cùng lúc ở một luồng độc lập khác
